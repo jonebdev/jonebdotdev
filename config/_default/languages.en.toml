@@ -1,0 +1,15 @@
+# config/_default/languages.en.toml
+
+title = "joneb.dev"
+
+[params.author]
+name = "Jonathan Botros"
+# image = "img/author.jpg"
+headline = "swe"
+bio = "A little bit about me"
+links = [
+  { website = "joneb.dev" },
+  { linkedin = "https://www.linkedin.com/in/joneb/"},
+  { github = "https://github.com/jonebdev"},
+  { instagram = "https://www.instagram.com/joneb_/"}
+]
