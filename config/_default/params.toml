@@ -1,11 +1,11 @@
-colorScheme = "marvel"
+colorScheme = "congo"
 defaultAppearance = "dark"
 header.layout = "fixed-fill-blur"
 mainSections = ["posts"]
 
 
 [homepage]
-# showRecent = true
+  # showRecent = true
   # layout="background"
   
 [article]

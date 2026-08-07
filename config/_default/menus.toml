@@ -10,16 +10,22 @@
   pageRef = "about"
   weight = 10
 
-[[main]]
-  name = "Topics"
-  pageRef = "topics"
-  weight = 20
+# [[main]]
+#   name = "Topics"
+#   pageRef = "topics"
+#   weight = 20
 
 [[main]]
   pre = "github"
   name = "GitHub"
   url = "https://github.com/jonebdev"
   weight = 30
+
+[[main]]
+  name = "Resume"
+  weight = 40
+  # pageRef = "resume"
+  url = "/static/jonathan_botros_resume.pdf"
 
 # [[main]]
 #   identifier = "github2"
