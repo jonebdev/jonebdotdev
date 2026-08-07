@@ -10,10 +10,6 @@
   pageRef = "about"
   weight = 10
 
-# [[main]]
-#   name = "Topics"
-#   pageRef = "topics"
-#   weight = 20
 
 [[main]]
   pre = "github"
@@ -25,14 +21,4 @@
   name = "Resume"
   weight = 40
   # pageRef = "resume"
-  url = "/static/jonathan_botros_resume.pdf"
-
-# [[main]]
-#   identifier = "github2"
-#   pre = "github"
-#   url = "https://github.com/nunocoracao/blowfish"
-#   weight = 40
-
-# [[footer]]
-#   name = "Privacy"
-#   url = "https://external-link"
+  url = "/jonathan_botros_resume.pdf"
