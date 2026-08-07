@@ -2,12 +2,15 @@ colorScheme = "congo"
 defaultAppearance = "dark"
 header.layout = "fixed-fill-blur"
 mainSections = ["posts"]
-
+logo = "j-line.svg"
 
 [homepage]
   # showRecent = true
   # layout="background"
-  
+
+[about]
+  showDate = false
+
 [article]
   showDate = true
   #showViews = true

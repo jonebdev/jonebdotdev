@@ -10,7 +10,6 @@
   pageRef = "about"
   weight = 10
 
-
 [[main]]
   pre = "github"
   name = "GitHub"

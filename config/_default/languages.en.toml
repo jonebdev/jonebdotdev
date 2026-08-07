@@ -1,11 +1,11 @@
 # config/_default/languages.en.toml
 
-title = "joneb.dev"
+title = "joneb"
 
 [params.author]
-name = "Jonathan Botros"
+name = "Jonathan E. Botros"
 # image = "img/author.jpg"
-headline = "swe"
+headline = "software engineer"
 bio = "A little bit about me"
 links = [
   { website = "joneb.dev" },
