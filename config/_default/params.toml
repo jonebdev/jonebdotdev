@@ -2,7 +2,7 @@ colorScheme = "congo"
 defaultAppearance = "dark"
 header.layout = "fixed-fill-blur"
 mainSections = ["posts"]
-logo = "j-line.svg"
+logo = "j-logo.svg"
 
 [homepage]
   # showRecent = true
