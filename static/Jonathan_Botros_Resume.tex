@@ -40,11 +40,11 @@
 \renewcommand{\footrulewidth}{0pt}
 
 % Adjust margins
-\addtolength{\oddsidemargin}{-0.6in}
-\addtolength{\evensidemargin}{-0.6in}
-\addtolength{\textwidth}{1in}
-\addtolength{\topmargin}{-.5in}
-\addtolength{\textheight}{1.0in}
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.0in}
+\addtolength{\topmargin}{-0.65in}
+\addtolength{\textheight}{1.3in}
 
 \urlstyle{same}
 
@@ -54,8 +54,8 @@
 
 % Sections formatting
 \titleformat{\section}{
-  \vspace{-4pt}\scshape\raggedright\large
-}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+  \vspace{-7pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-6pt}]
 
 % Ensure that generate pdf is machine readable/ATS parsable
 \pdfgentounicode=1
@@ -63,9 +63,7 @@
 %-------------------------
 % Custom commands
 \newcommand{\resumeItem}[1]{
-  \item\small{
-    {#1 \vspace{-2pt}}
-  }
+  \item{\small\setlength{\baselineskip}{10.5pt}#1\par}
 }
 
 \newcommand{\resumeHeading}[4]{
@@ -78,10 +76,10 @@
 
 \newcommand{\resumeSubheading}[4]{
   \vspace{-1pt}\item
-    \begin{tabular*}{0.99\textwidth}[t]{l@{\extracolsep{\fill}}r}
+    \begin{tabular*}{\textwidth}[t]{l@{\extracolsep{\fill}}r}
       \textbf{#1} & #2 \\
       \textit{\small#3} & \textit{\small #4} \\
-    \end{tabular*}\vspace{-7pt}
+    \end{tabular*}\vspace{-3.5pt}
 }
 
 \newcommand{\resumeSubSubheading}[2]{
@@ -102,10 +100,10 @@
 
 \renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
 
-\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
-\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
-\newcommand{\resumeItemListStart}{\begin{itemize}}
-\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-10pt}}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}, itemsep=2.5pt, parsep=0pt, topsep=2pt]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}\vspace{-6pt}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.15in, itemsep=1.5pt, parsep=0pt, topsep=2pt]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-4.0pt}}
 
 %-------------------------------------------
 %%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -131,6 +129,10 @@
       {New Jersey Institute of Technology}{Newark, NJ}
       {Bachelor of Arts in Computer Science}
       {September 2016 -- May 2020}
+    \resumeSubheading
+      {Georgia Institute of Technology}{Online}
+      {Masters in Cyber Security}
+      {September 2026 -- Present}
   \resumeSubHeadingListEnd
 
 
@@ -158,56 +160,63 @@
 % -------------------------------------------
 
     \resumeSubheading
-      {DevOps Engineer}{May 2025 -- Present}
+      {Lead DevOps Software Engineer}{May 2025 -- Present}
       {Johnson \& Johnson}{Raritan, NJ}
-      \resumeItemListStart[leftmargin=0.15in]
-        \resumeItem{Leading development of Johnson \& Johnson's Jenkins CI/CD Jenkins Library, used by thousands of developers internally.}
-        \resumeItem{Modernized NPM pipeline by eliminating redundant installs, reducing build times by 2-4 minutes.}
-        \resumeItem{Building Next Gen CI/CD pipelines using interally built CLIs using Go, leading to increased performance by 10x.}
+      \resumeItemListStart
+        \resumeItem{Maintainer of Johnson \& Johnson's Jenkins CI/CD Shared Jenkins Library, used by 1000+ engineers internally}
+        \resumeItem{Optimized NPM Jenkins pipeline by eliminating redundant installs, reducing build times by 2-4 minutes}
+        \resumeItem{Building Next Gen CI/CD pipelines using Go, leading to 10x performance compared to J\&J's Shared Jenkins Library}
+        \resumeItem{Launched a developer companion app that lets developers leverage AI to assist in implementation and code reviews}
+        \resumeItem{Oversee DevOps Support Team to answer 2,000+ cases annually, increasing of adoption of J\&J technology}
     \resumeItemListEnd
 
     \resumeSubheading
       {Lead Full Stack Software Engineer}{April 2023 -- May 2025}
-      {Kenvue (Formerly Known as Johnson \& Johnson Consumer Health)}{Skillman, NJ}
-      \resumeItemListStart[leftmargin=0.15in]
-        \resumeItem{Spearheaded development of Kenvue's Developer Portal built with Backstage.io, Typescript, React and Express.js, allowing 100+ teams to analyze and manage services, discover techincal documentation, and create new projects via templates. }
-        \resumeItem{Launched 5+ Software Templates that include logging, linting, unit tests, and CI/CD pipelines. The template creation process includes integrations with tools like Sonarqube and Snyk, reducing the set up time from days to minutes.}
-        \resumeItem{Migrated the developer portal from an EC2 to a Kubernetes cluster, establishing a DevSecOps Jenkins pipeline for multi-environment deployment via ArgoCD, reducing the release process from 1-2 hours to 10-15 minutes.}
-        \resumeItem{Provided guidance and solution architecture for 3+ teams in the MarTech sector, ensuring adherence to best practices.}
-        \resumeItem{Promoted the adoption of containerized static websites, resulting in the deployment of key brand websites with 1000+ visitors to a shared Kubernetes cluster, enhancing scalability, reducing costs, and increasing performance. }
+      {Kenvue (Formerly Known as Johnson \& Johnson Consumer Health)}{Summit, NJ}
+      \resumeItemListStart
+        \resumeItem{Spearheaded development of Kenvue's Developer Portal built with Backstage.io, Typescript, React and Express.js, allowing 100+ teams to analyze and manage services, discover technical documentation, and create new projects via templates }
+        % \resumeItem{Launched 5+ Software Templates that include logging, linting, unit tests, CI/CD pipelines, and integration with tools like Snyk and Sonarqube, reducing the set up time for new projects from days to minutes}
+        \resumeItem{Launched 5+ Software Templates, ensuring quality with integrated DevSecOps pipelines for developer productivity}
+        \resumeItem{Migrated the developer portal from an EC2 to a Kubernetes cluster, establishing a DevSecOps Jenkins pipeline for multi-environment deployment via ArgoCD, reducing the release process from 1-2 hours to 10-15 minutes}
+        \resumeItem{Provided solution architecture for new APIs to 3+ teams in the MarTech sector, ensuring adherence to best practices}
+        \resumeItem{Designed mobile app framework for Kenvue apps with React Native, and architect 2 existing apps to use microservices}
+        \resumeItem{Promoted the adoption of containerized static websites, resulting in the deployment of key brand websites with 1000+ visitors to a shared Kubernetes cluster, enhancing scalability, reducing costs, and increasing performance}
     \resumeItemListEnd
     
     \resumeSubheading
       {Senior Full Stack Software Developer}{May 2022 -- March 2023}
       {Johnson \& Johnson}{Raritan, NJ}
-      \resumeItemListStart[leftmargin=0.15in]
-        \resumeItem{Engineered a React Native app for image labeling, accelerating the training of over 10 AI models for robotic surgery.}
-        \resumeItem{Implemented CI/CD Jenkins pipeline for the mobile app web portal, which included unit tests, linting, static analysis, and deployment, boosting release efficiency by 40\% and incorporated best practices in code quality and deployment.}
-        \resumeItem{Improved performance for the app's REST API. Removed 300 code smells, and increased unit test coverage by 50\%.}
-        \resumeItem{Rewrote web portal using React, TypeScript, and Tailwind, improving data visualization and administrative functionality.}
+      \resumeItemListStart
+        \resumeItem{Engineered a React Native app for image labeling, accelerating the training of over 10 AI models for robotic surgery}
+        % \resumeItem{Pioneered CI/CD Jenkins pipeline for the mobile app web portal, which included unit tests, linting, static analysis, and deployment, boosting release efficiency by 40\% and incorporated best practices in code quality and deployment}
+        \resumeItem{Pioneering the CI/CD pipeline for the mobile app web portal, migrating from a manual deployment process}        
+        \resumeItem{Improved performance for the app's REST API. Removed 300 code smells, and increased unit test coverage by over 50\%}
+        \resumeItem{Rewrote web portal using React, TypeScript, and Tailwind, improving data visualization and administrative functionality}
       \resumeItemListEnd
 
     \resumeSubheading
       {Software Developer}{June 2020 -- May 2022}
       {Johnson \& Johnson}{Raritan, NJ}
-      \resumeItemListStart[leftmargin=0.15in]
-        \resumeItem{Led backend PHP development for the Care4Today app which tracks patient symptoms, medication, and appointments. Created new trackers to generate risk scores, facilitating the onboarding of 100+ new clinical sites for research studies.}
-        \resumeItem{Coached 3 other developers on the Care4Today backend team, enabling them to reduce tech debt by 30\% and increase unit tests by 10\% across the backend. Solved issues with Jenkins builds \& reviewed and debugged code with team.}
-        \resumeItem{Architected serverless Node.js REST API for an mobile application to scan hashed bar codes stored in a PostgreSQL database for the Johnson \& Johnson Covid Vaccine, enabling lab workers to verify vaccine expiration status efficiently.}
-        \resumeItem{Played key role in API strategy contributing to the Johnson \& Johnson API Catalog, which hosts over 150 APIs for internal discovery. Established CI/CD tools to streamline the upload of OpenAPI specifications to the API Catalog. }
+      \resumeItemListStart
+        \resumeItem{Led backend development for Care4Today, an app that tracked symptoms, medication, and appointments for 1000+ users}
+        \resumeItem{Created new trackers for Care4Today to generate risk scores, resulting in 100+ new clinical sites onboarded to the app}
+        \resumeItem{Coached 3 other developers on the Care4Today backend team, enabling them to reduce tech debt by 30\% and increase unit tests by 10\% across the backend. Solved issues with Jenkins builds \& reviewed and debugged code with team}
+        \resumeItem{Architected serverless Node.js REST API for an mobile application to scan hashed bar codes stored in a PostgreSQL database for the Johnson \& Johnson Covid Vaccine, enabling lab workers to verify vaccine expiration status efficiently}
+        \resumeItem{Directed API strategy and developed Johnson \& Johnson's API Catalog, which hosts over 150 APIs for internal discovery}
+        \resumeItem{Established CI/CD tools to streamline the upload of OpenAPI specifications to the API Catalog}
       \resumeItemListEnd
         \resumeSubheading
       {Software Engineering Co-op}{June 2019 -- December 2019}
       {Johnson \& Johnson}{Raritan, NJ}
-      \resumeItemListStart[leftmargin=0.15in]
-        \resumeItem{Transitioned 10+ APIs in a critical API migration project from Apigee Trireme to Apigee Hosted Targets, documenting the migration process and supporting 4 overseas teams, successfully reaching internal deadlines ahead of schedule. }
-        \resumeItem{Developed features for an internal developer companion application, built with Node.js \& React. The system provided a centralized source of data pooled from CI/CD tooling, resulting in valuable metrics for over 100+ J\&J projects.}
+      \resumeItemListStart
+        \resumeItem{Transitioned 10+ APIs in a critical API migration project from Apigee Trireme to Apigee Hosted Targets, documenting the migration process and supporting 4 overseas teams, successfully reaching internal deadlines ahead of schedule}
+        \resumeItem{Developed features for an internal developer companion application, built with Node.js \& React. The system provided a centralized source of data pooled from CI/CD tooling, resulting in valuable metrics for over 100+ J\&J projects}
       \resumeItemListEnd
 
       \resumeSubheading
       {IT Intern}{May 2018 -- August 2018}
       {NJM Insurance}{West Trenton, NJ}
-      \resumeItemListStart[leftmargin=0.15in]
+      \resumeItemListStart
         \resumeItem{Contributed to Selenium-based Automation Testing Tool using AngularJS, Java, and SQL, significantly improving automated QA testing experience for customer service tools, leading to 20\% less issues in new sign ups.}
       \resumeItemListEnd
   
@@ -260,11 +269,11 @@
 %
 %-----------PROGRAMMING SKILLS-----------
 \section{Technical Skills}
- \begin{itemize}[leftmargin=0.15in, label={}]
+ \begin{itemize}[leftmargin=0.15in, label={}, topsep=2pt, parsep=0pt, itemsep=0pt]
     \small{\item{
-     \textbf{Languages}{: Typescript, Javascript, Python, PHP, Bash, PostgreSQL, Java, HTML, CSS, Groovy, C++} \\
+     \textbf{Languages}{: Typescript, Javascript, Go, Groovy, Bash, Python, PHP,  PostgreSQL, Java, HTML, CSS,  C++} \\
      \textbf{Frameworks and Libraries}{: React, Express.js, Next.js, React Native, FastAPI, Symfony, Knex.js, Backstage, Tailwind} \\
-     \textbf{Developer Tools}{: Git, Docker, Kubernetes, Jenkins, Vite, AWS, Apigee, VSCode, Jenkins, Jira, Helm, Snyk, ArgoCD} \\
+     \textbf{Developer Tools}{: Git, Docker, Kubernetes, Helm, ArgoCD, Jenkins, AWS, Vite, Apigee, VSCode, Jira, Snyk}
     }}
  \end{itemize}
 

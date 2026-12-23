@@ -1,0 +1,38 @@
+colorScheme = "congo"
+defaultAppearance = "dark"
+header.layout = "fixed-fill-blur"
+mainSections = ["posts"]
+logo = "j-line.svg"
+
+[homepage]
+  # showRecent = true
+  # layout="background"
+
+[about]
+  showDate = false
+
+[article]
+  showDate = true
+  #showViews = true
+  #showLikes = true
+  showDateUpdated = false
+  showAuthor = true
+  showHero = true
+  heroStyle = "basic" # valid options: basic, big, background
+  showBreadcrumbs = true
+  showDraftLabel = true
+  showEdit = false
+  # editURL = "https://github.com/username/repo/"
+  editAppendPath = true
+  seriesOpened = false
+  showHeadingAnchors = true
+  showPagination = true
+  invertPagination = false
+  showReadingTime = true
+  showTableOfContents = true
+  showTaxonomies = false 
+  showAuthorsBadges = false 
+  showWordCount = true
+  showSummary = true
+  sharingLinks = [ "linkedin", "twitter", "whatsapp", "pinterest", "reddit", "facebook", "email"]
+
